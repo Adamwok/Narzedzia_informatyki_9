@@ -1,0 +1,13 @@
+[lint]
+select = ["ALL"]
+ignore = [
+    "CPY001",  # Missing copyright notice
+    "D203",    # Incompatible with D211
+    "D213",    # Incompatible with D212
+    "COM812",  # Conflicts with ruff formatter
+    "T201",    # Allow print statements in CLI/demo scripts
+    "EM101",   # Allow string literals in exception constructors
+    "TRY003",  # Allow descriptive messages in exception constructors
+    "PLR2004", # Allow clear numeric comparisons (e.g. months 1-12)
+    "S101",    # Allow assert statements (used in models and tests)
+]
